@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game - Classic Arcade Fun</title>
+    <meta name="description" content="Play the classic snake game with beautiful modern UI and smooth animations">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="game-wrapper">
+            <header class="game-header">
+                <h1>🐍 Snake Game</h1>
+                <div class="score-container">
+                    <div class="score-item">
+                        <span class="score-label">Score</span>
+                        <span class="score-value" id="score">0</span>
+                    </div>
+                    <div class="score-item">
+                        <span class="score-label">Stage</span>
+                        <span class="score-value stage-display">
+                            <span id="stage">1</span>
+                            <span class="stage-name" id="stageName">Beginner</span>
+                        </span>
+                    </div>
+                    <div class="score-item">
+                        <span class="score-label">High Score</span>
+                        <span class="score-value" id="highScore">0</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="game-board-container">
+                <canvas id="gameCanvas"></canvas>
+
+                <div class="game-overlay" id="startScreen">
+                    <div class="overlay-content">
+                        <h2 class="overlay-title">🐍 Snake Game</h2>
+                        <p class="overlay-text">Use arrow keys to move</p>
+                        <p class="overlay-text">Complete 5 stages • 10 points each</p>
+                        <button class="btn btn-primary" id="startBtn">Start Game</button>
+                    </div>
+                </div>
+
+                <div class="game-overlay hidden" id="gameOverScreen">
+                    <div class="overlay-content">
+                        <h2 class="overlay-title">Game Over!</h2>
+                        <p class="overlay-text">Your Score: <span id="finalScore">0</span></p>
+                        <p class="overlay-text high-score-text">High Score: <span id="finalHighScore">0</span></p>
+                        <button class="btn btn-primary" id="restartBtn">Play Again</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls-info">
+                <div class="control-item">
+                    <span class="key-icon">↑</span>
+                    <span class="key-icon">↓</span>
+                    <span class="key-icon">←</span>
+                    <span class="key-icon">→</span>
+                </div>
+                <p class="control-text">Use arrow keys to control the snake</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
